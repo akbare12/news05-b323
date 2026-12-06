@@ -1,0 +1,4 @@
+tmp/
+.makefun/
+__pycache__/
+out/
